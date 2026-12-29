@@ -1,0 +1,13 @@
+[project]
+name = "feishu-sync"
+version = "0.1.0"
+description = "Convert Codex Pages and Markdown for Feishu Docs"
+requires-python = ">=3.11"
+dependencies = [
+    "markdown-it-py>=3",
+    "pillow",
+    "playwright",
+]
+
+[tool.uv]
+package = false
